@@ -18,6 +18,7 @@ export const viewport: Viewport = {
 };
 
 // Applies the saved theme before paint to avoid a light/dark flash.
+// test deployment
 const themeScript = `(function(){try{var t=localStorage.getItem('wh-theme')||'system';var d=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('dark')}catch(e){}})()`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
